@@ -86,6 +86,12 @@ Con esta extensión tienes la posibilidad de auto iniciar el cronometro de HitCo
 Si desea saber cómo Funciona exactamente visite:
 [IGT SoulsGame Explained](https://github.com/FrankvdStam/SoulSplitter/wiki/IGT-in-soulsgames-explained)
 
+### Notas del Cronometro:
+- **En Celeste y Cuphead** el cronometro por AutoTimer con Real Time inicia cuando comienza un nivel y no se detiene, mientras que en otros juegos se detrenda automaticamente si se va al menu o se cierra el juego.
+- **En Cuphead** el cronometro por IGT empieza en el menu principal y toma valores del save una vez cargado.
+- Si se selecciona cualquier **opcion de IGT** el control sobre el inicio del cronometro de forma manual quedara deshabilitado.
+- **El IGT de Ds2 y Hollow Knight** se calculan manualmente iniciando y parando el cronometro cuando hay cinematicas o una pantalla de carga.
+
 ## ASL Scripts
 **ASL (Auto Split Language) es un lenguaje de programación creado para LiveSplit** que permite desarrollar un AutoSplitter de forma sencilla para la aplicación, se adaptó "*LiveSplit.ScriptableAutoSplit.dll*" para que funcione en AutoSplitterCore y obtener los beneficios del Script en la extensión.
 
@@ -104,7 +110,7 @@ Si desea saber cómo Funciona exactamente visite:
 
 ### Obtener Scripts ASL 
 ![ASLObtain](https://github.com/neimex23/HitCounterManager/blob/master/Images/Wiki/ASLObtain.png)
-- **Descarga e Instale Livesplit**: livesplit.org/downloads/
+- **Descarga e Instale [LiveSplit](livesplit.org/downloads/)**
 - Abra el programa y clic derecho sobre él, **layout -> Edit Split**.
 en "Game" pon el juego que buscas
 - Selecciona la opción "Active" y luego en "Settings", **si el juego tiene AutoSplitter** se le mostrara una ventana muy similar a la de AutoSplitterCore con una lista de banderas para seleccionar
@@ -118,8 +124,8 @@ Localice y use el archivo  "Game.ASL"
 ![Info](https://github.com/neimex23/HitCounterManager/blob/master/Images/Wiki/About_Info.png)
 ![License](https://github.com/neimex23/HitCounterManager/blob/master/Images/Wiki/About_License.png)
 
-**Info**: Aquí puedes ver **Notas sobre los Splitters**, se irán mencionando a largo de la wiki.
-**Licencias**: Para ***evitar problemas legales*** se muestran nombres, colaboraciones y tipos de licencia en el programa, aquí puedes consultar todas.
+- **Info**: Aquí puedes ver **Notas sobre los Splitters**, se irán mencionando a largo de la wiki.
+- **Licencias**: Para ***evitar problemas legales*** se muestran nombres, colaboraciones y tipos de licencia en el programa, aquí puedes consultar todas.
 
 # Sekiro Splitter
 ## Muere un Boss
@@ -196,5 +202,93 @@ Usar esta opción si el evento que buscan no está en las opciones anteriores
 	 - **Inmediatly**: El Evento sucedera inmediatamente.
 
 # Dark Souls
-### Muy Pronto
+## Compatibilidad
+El Spliter es compatibile con las ultimas versiones de **Dark Souls Prepare to Die** y **Dark Souls Remastered**
 
+## Muere un Boss
+Con esta configuración se pasara automáticamente de Split cuando un Boss muera
+
+![SekiroBosses](https://github.com/neimex23/HitCounterManager/blob/master/Images/Wiki/SekiroBosses.png)
+
+> Misma estructura que Sekiro pero en Ds1
+
+ - **How**:  
+	- **Loading Game After**: El evento sucederá luego de una pantalla de carga
+	- **Inmediatly**: El Evento sucede inmediatamente después de recibir las almas
+ - **Bosses**:
+Asylum Demon
+Bell Gargoyle
+Capra Demon
+Ceaseless Discharge
+Centipede Demon
+Chaos Witch Quelaag
+Crossbreed Priscilla
+Dark Sun Gwyndolin
+Demon Firesage
+Four Kings
+Gaping Dragon
+Great Grey Wolf Sif
+Gwyn Lord of Cinder
+Iron Golem
+Moonlight Butterfly
+Nito
+Ornstein And Smough
+Pinwheel
+Seath the Scaleless
+Stray Demon
+Taurus Demon
+The Bed of Chaos
+Artorias the Abysswalker
+Black Dragon Kalameet
+Manus, Father of the Abyss
+Sanctuary Guardian
+
+## Activar Fogata
+Con esta configuración se pasará automáticamente de Split cuando un fogata sea activada
+
+![Ds1Bonfire](https://github.com/neimex23/HitCounterManager/blob/master/Images/Wiki/Ds1BonFire.png)
+- **Bonfire**: Se debe seleccionar el bonfire a splitear
+- **State**:
+	- **Discovered**:  Cuando la hogera es cargada en el mapa
+	- **Unlocked**: Cuando se Activa la hogera
+	- **Kindled 1**: Cuando se sube el Estus +1 en esa hoguera
+	- **Kindled 2**: Cuando se sube el Estus +2 en esa hoguera
+	- **Kindled 3**: Cuando se sube el Estus +3 en esa hoguera
+- **How**:  
+	- **Loading Game After**: El evento sucederá luego de una pantalla de carga
+	- **Inmediatly**: El Evento sucede inmediatamente después de State
+
+## Sube Nivel Personaje
+Con esta configuración se pasará automáticamente de Split cuando se suba una Stat especifica en una hoguera
+
+![Ds1Lvl](https://github.com/neimex23/HitCounterManager/blob/master/Images/Wiki/Ds1Lvl.png)
+- **Attribute**: Selecciona el attributo
+- **Value**: El valor el cual por el atributo realiza Split
+**How**:  
+	- **Loading Game After**: El evento sucederá luego de una pantalla de carga
+	- **Inmediatly**: El Evento sucede inmediatamente al subir el nivel.
+
+## Pasar sobre Posición
+Con esta configuración se pasara automáticamente de Split cuando el jugador pase por cierta ubicación
+
+![Ds1Position](https://github.com/neimex23/HitCounterManager/blob/master/Images/Wiki/Ds1Position.png)
+
+- **How**:
+	-  **Loading Game After**: El evento sucederá luego de una pantalla de carga
+	- **Inmediatly**: El Evento sucede inmediatamente al pasar la zona
+- **Get Position**: Con el jugador en el sitio rellena automáticamente los valores **X,Y,Z**
+- **Margin**: Es el margen de la posición en todas las direcciones +/- Valor
+
+## Obtener un Item
+Con esta configuración se pasara automáticamente de Split cuando el jugador obtenga un Item
+
+![SekiroBosses](https://github.com/neimex23/HitCounterManager/blob/master/Images/Wiki/SekiroBosses.png)
+
+> Estructura Similar a Bosses pero con items
+ - **How**:  
+	- **Loading Game After**: El evento sucederá luego de una pantalla de carga
+	- **Inmediatly**: El Evento sucede inmediatamente después de recibir las almas
+ - **Items**:
+Todos los Items del juego.
+
+# Dark Souls 2
