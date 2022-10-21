@@ -88,6 +88,7 @@ Si desea saber cómo Funciona exactamente visite:
 
 ## ASL Scripts
 **ASL (Auto Split Language) es un lenguaje de programación creado para LiveSplit** que permite desarrollar un AutoSplitter de forma sencilla para la aplicación, se adaptó "*LiveSplit.ScriptableAutoSplit.dll*" para que funcione en AutoSplitterCore y obtener los beneficios del Script en la extensión.
+
 ![ASLImage](https://github.com/neimex23/HitCounterManager/blob/master/Images/Wiki/ASL.png)
 
  1. **Ruta de Script**: Aquí con "Browser" puedes seleccionar el Script ASL
@@ -103,21 +104,22 @@ Si desea saber cómo Funciona exactamente visite:
 
 ### Obtener Scripts ASL 
 ![ASLObtain](https://github.com/neimex23/HitCounterManager/blob/master/Images/Wiki/ASLObtain.png)
-[1] Descarga e Instale Livesplit: livesplit.org/downloads/
-[2] Abra el programa y clic derecho sobre él, layout -> Edit Split.
+- **Descarga e Instale Livesplit**: livesplit.org/downloads/
+- Abra el programa y clic derecho sobre él, **layout -> Edit Split**.
 en "Game" pon el juego que buscas
-[3] Selecciona la opción "Active" y luego en "Settings", **si el juego tiene AutoSplitter** se le mostrara una ventana muy similar a la de AutoSplitterCore con una lista de banderas para seleccionar
-[4] No cierre el programa y diríjase a la ruta del programa, 
-Default: C:\Program Files (x86)\LiveSplit\Components
-[5] Localice y usa el archivo  "Game.ASL"
+- Selecciona la opción "Active" y luego en "Settings", **si el juego tiene AutoSplitter** se le mostrara una ventana muy similar a la de AutoSplitterCore con una lista de banderas para seleccionar
+- **No cierre el programa y diríjase a la ruta del programa**, 
+*Default*: C:\Program Files (x86)\LiveSplit\Components
+Localice y use el archivo  "Game.ASL"
 
 
 
 ## About y Licencias
 ![Info](https://github.com/neimex23/HitCounterManager/blob/master/Images/Wiki/About_Info.png)
 ![License](https://github.com/neimex23/HitCounterManager/blob/master/Images/Wiki/About_License.png)
-Aquí puedes ver **Notas sobre los Splitters**, se irán mencionando a largo de la wiki.
-Para ***evitar problemas legales*** se muestran nombres y colaboraciones en el programa, aquí puedes consultar todas.
+
+**Info**: Aquí puedes ver **Notas sobre los Splitters**, se irán mencionando a largo de la wiki.
+**Licencias**: Para ***evitar problemas legales*** se muestran nombres, colaboraciones y tipos de licencia en el programa, aquí puedes consultar todas.
 
 # Sekiro Splitter
 ## Muere un Boss
@@ -125,7 +127,7 @@ Con esta configuración se pasara automáticamente de Split cuando un Boss muera
 
 ![SekiroBosses](https://github.com/neimex23/HitCounterManager/blob/master/Images/Wiki/SekiroBosses.png)
  - **How**:  
-	-  **Loading Game After**: El evento sucederá luego de una pantalla de carga
+	- **Loading Game After**: El evento sucederá luego de una pantalla de carga
 	- **Inmediatly**: El Evento sucede inmediatamente después de recibir la memoria
  - **Bosses**:
 Genichiro Ashina - Tutorial *{Despues de la cinematica}*
@@ -162,7 +164,7 @@ Fountainhead Palace
 2. **Índex**: Se muestra el nombre del ídolo y un check el cual identifica si esta activo
  (Clic para Seleccionar)
 4. **Control**: Una vez seleccionado puedes comprobar el nombre del ídolo en "Select"
-	-  **Loading Game After**: El evento sucederá luego de una pantalla de carga
+	- **Loading Game After**: El evento sucederá luego de una pantalla de carga
 	- **Inmediatly**: El Evento sucede inmediatamente después de activar el ídolo
 	- **Add/Remove**: Añade o remueve el evento en índex
 
@@ -177,7 +179,8 @@ Con esta configuración se pasara automáticamente de Split cuando el jugador pa
 - **Margin**: Es el margen de la posición en todas las direcciones +/- Valor
 
 ## Mortal Journey Run
-Caso Especial para travesía Mortal, se basa en identificadores de posición y es recomendable ** establecer solo esta opción** si es la run a realizar.
+Caso Especial para travesía Mortal, se basa en identificadores de posición y es recomendable 
+**establecer solo esta opción** si es la run a realizar.
 
 ![SekiroMJ](https://github.com/neimex23/HitCounterManager/blob/master/Images/Wiki/SekiroMortalJourney.jpg)
 ## Eventos Personalizados
@@ -188,8 +191,8 @@ Usar esta opción si el evento que buscan no está en las opciones anteriores
 ![CustomFlag](https://github.com/neimex23/HitCounterManager/blob/master/Images/Wiki/SekiroCF.png)
 
  - **Get List Flags**: Abre un navegador con un Excel que contiene referencias a todos los eventos en Sekiro. Si es por número debe ingresarse en ID, en caso contrario utilizar las opciones que aparecen.
- - - **How**:
-	 -  **Loading Game After**: El evento sucedera luego de una pantalla de carga
+  - **How**:
+	 - **Loading Game After**: El evento sucedera luego de una pantalla de carga
 	 - **Inmediatly**: El Evento sucedera inmediatamente.
 
 # Dark Souls
