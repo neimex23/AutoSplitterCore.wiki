@@ -1,9 +1,0 @@
-Welcome to the AutoSplitterCore wiki!
-Here You Can Found every about the addons for HCM
-
-- English Wiki
-
-Bienvenido a la Wiki de AutoSplitterCore 
-Aqui Podras Encontrar Todo lo que necesitas Saber sobre la Extension para HCM
-
-- Español Wiki
