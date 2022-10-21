@@ -3,7 +3,7 @@
 **AutoSplitterCore** es una Extensión para HitCounterManager que permite la posibilidad de pasar Split automáticamente cuando un suceso interno en el juego sucede.
 
 ## Características
- 1. **AutoTimers**: HCM tiene un Timer interno y en el layout para Obs, podrá iniciar el contador automáticamente, cundo inicie la run, a su vez este se puede configurar para tomar valores de tiempo de juego (IGT)
+ 1. **AutoTimers**: HCM tiene un Timer interno y en el layout para Obs, podrá iniciar el contador automáticamente cundo inicie la run, a su vez este se puede configurar para tomar valores de tiempo de juego (IGT)
 
  2. **AutoMods**: Para Sekiro y Elden Ring mediante Código en ejecución podrá disfrutar de mods sin la necesidad de instalar nada extra
 
@@ -12,13 +12,13 @@
 	- Elden Ring: No Intros
 	
 ## Programa principal
-![MainProgram](https://github.com/neimex23/HitCounterManager/blob/master/Images/Tutorial/Main.png)
+![MainProgram](https://github.com/neimex23/HitCounterManager/blob/master/Images/Wiki/Main.png)
  1.  **Seleccionador de Juego**: Aqui Seleccionas el juego para activar su AutoSplitter
  2.  **Modo Practica**: Si Se activa este modo **No** Pasara Split Automaticamente, aunque el juego este seleccionado, util para cuando se cargan partidas en run.
- 3.  **Configuracion AutoSplitter:** Abre una nueva ventana con toda la configuracion disponible para el autosplit
+ 3.  **Configuración AutoSplitter:** Abre una nueva ventana con toda la configuracion disponible para el autosplit
  
  ## Nuevos Accesos Rápidos
-![Settings1](https://github.com/neimex23/HitCounterManager/blob/master/Images/Tutorial/Settings1.png)
+![Settings1](https://github.com/neimex23/HitCounterManager/blob/master/Images/Wiki/Settings1.png)
 
 Para Configurarlos se debe chequear la palomita correspondiente para luego clicar dentro del rectángulo y asignar un acceso rápido para el evento en cuestión
 
@@ -29,7 +29,7 @@ Para Configurarlos se debe chequear la palomita correspondiente para luego clica
  5. **Quita un Hit** en la columna "Way" al anterior Split
 
 ## Principal Configuración
-![MainSettings](https://github.com/neimex23/HitCounterManager/blob/master/Images/Tutorial/MainSettings.png)
+![MainSettings](https://github.com/neimex23/HitCounterManager/blob/master/Images/Wiki/MainSettings.png)
 1. Estos Botones Permiten abrir configuraciones especificas por juego y otros
 2. Aquí podrás comprobar si tienes la última versión de AutoSplitterCore
 	- **Current Version:** Muestra la versión actual de la extensión
@@ -57,12 +57,10 @@ Existen muchas formas de configurar los Splitters, iremos juego a juego mas adel
 6. **Lista**: Aquí aparecen todos los eventos que configuraste, puedes eliminar uno dando doble clic sobre el evento
 
 ## Sobre y Licencias
-![Info](https://github.com/neimex23/HitCounterManager/blob/master/Images/Tutorial/About_Info.png)
-![License](https://github.com/neimex23/HitCounterManager/blob/master/Images/Tutorial/About_License.png)
-
-Aquí puedes ver Notas sobre los Splitters, se irán mencionando a largo de la wiki.
-
-Para evitar problemas legales se muestran nombres y colaboraciones en el programa, aquí puedes consultar todas.
+![Info](https://github.com/neimex23/HitCounterManager/blob/master/Images/Wiki/About_Info.png)
+![License](https://github.com/neimex23/HitCounterManager/blob/master/Images/Wiki/About_License.png)
+Aquí puedes ver **Notas sobre los Splitters**, se irán mencionando a largo de la wiki.
+Para ***evitar problemas legales*** se muestran nombres y colaboraciones en el programa, aquí puedes consultar todas.
 
 # Sekiro Splitter
 ### MuyPronto
