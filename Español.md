@@ -17,6 +17,13 @@
  2.  **Modo Practica**: Si Se activa este modo **No** Pasara Split Automaticamente, aunque el juego este seleccionado, util para cuando se cargan partidas en run.
  3.  **Configuración AutoSplitter:** Abre una nueva ventana con toda la configuracion disponible para el autosplit
  
+ ### Notas Sobre el Programa
+- **Se Recomienda Configurar todo** antes de activar un juego para Splitear, con el fin de evitar Splits automáticos por accidente.
+Sea precavido cuando ingrese una posición con esto en cuenta.
+- Para que al AutoTimer funcione correctamente, aunque no se haya configurado nada del Splitter debe seleccionar el juego en "**GameToSplit**"
+- Independientemente de lo que este escrito en los Splits el programa pasara Split automáticamente **+1 de la posición actual**
+- **Cuando un Evento en un juego ocurre** y este pasa Split internamente una variable se establece en verdadero **impidiendo** que el evento no ocurra devuelta, para reiniciar esta variable se debe reiniciar run, con el acceso rápido o el botón del HitCounterManager
+ 
  ## Nuevos Accesos Rápidos
 ![Settings1](https://github.com/neimex23/HitCounterManager/blob/master/Images/Wiki/Settings1.png)
 
@@ -55,6 +62,56 @@ Existen muchas formas de configurar los Splitters, iremos juego a juego mas adel
 	- Otros
 5. **Añadir**; Una vez configurados los campos de arriba añadirás a la parte inferior el evento, si algún dato es erróneo se mostrará un mensaje.
 6. **Lista**: Aquí aparecen todos los eventos que configuraste, puedes eliminar uno dando doble clic sobre el evento
+
+## Cronometro
+Con esta extensión tienes la posibilidad de auto iniciar el cronometro de HitCounterManager y establecer que sus valores sean iguales al del juego o usar tiempo real.
+
+![Timer](https://github.com/neimex23/HitCounterManager/blob/master/Images/Wiki/Timer.png)
+
+  1.  **Seleccionador de Juego**: Aquí Seleccionas el juego para configurar opciones del cronometro
+  2. **Desactivar Todo**: Borra toda la configuración del cronometro en todos los juegos
+  3. **Timer Box**: Se muestran las opciones del juego seleccionado
+  4. **Enable AutoTimer**: Activas la opción para el juego seleccionado de auto iniciar el cronometro cuando una run es empezada.
+  5. **Metodos del Cronometro**:
+	  - **Real Time**: Usa el cronometro nativo de HitCounterManager
+	  - **InGameTime**: Usa los valores de tiempo del juego, parando en cargas y usando los tiempos del archivo de guardado
+
+### Banderas del Cronometro:
+	- **AutoTimer con Real Time**: 
+		- Luego de Iniciar una partida nueva o cargarla
+	- **InGameTime**: 
+		 - Nueva Partida: Luego de la cinemática de Inicio y su carga.
+		 - Partida Cargada: Luego de la carga.
+
+Si desea saber cómo Funciona exactamente visite:
+[IGT SoulsGame Explained](https://github.com/FrankvdStam/SoulSplitter/wiki/IGT-in-soulsgames-explained)
+
+## ASL Scripts
+**ASL (Auto Split Language) es un lenguaje de programación creado para LiveSplit** que permite desarrollar un AutoSplitter de forma sencilla para la aplicación, se adaptó "*LiveSplit.ScriptableAutoSplit.dll*" para que funcione en AutoSplitterCore y obtener los beneficios del Script en la extensión.
+![ASLImage](https://github.com/neimex23/HitCounterManager/blob/master/Images/Wiki/ASL.png)
+
+ 1. **Ruta de Script**: Aquí con "Browser" puedes seleccionar el Script ASL
+ 2. **Split**: Con esta opción activas o desactivas el Split automático para ASL
+ 3. **Opciones**: Aquí varía dependiendo el Script Seleccionado, chequea las opciones que quieras
+ 4. **Opciones rápidas**: 
+	 - **Check All**: Tilda todas las opciones
+	 - **Uncheck All**: Destilada todas las opciones
+	 - **Reset to Default**: Reinicia todo al principio
+  5.  **Update Script**: **Utilizar solo Si** las opciones no aparecen luego de 5-10 segundos
+  6. **Get ASL Scripts**: Abre un navegador que muestra instrucciones de cómo obtener un Script de ASL en LiveSplit
+
+
+### Obtener Scripts ASL 
+![ASLObtain](https://github.com/neimex23/HitCounterManager/blob/master/Images/Wiki/ASLObtain.png)
+[1] Descarga e Instale Livesplit: livesplit.org/downloads/
+[2] Abra el programa y clic derecho sobre él, layout -> Edit Split.
+en "Game" pon el juego que buscas
+[3] Selecciona la opción "Active" y luego en "Settings", **si el juego tiene AutoSplitter** se le mostrara una ventana muy similar a la de AutoSplitterCore con una lista de banderas para seleccionar
+[4] No cierre el programa y diríjase a la ruta del programa, 
+Default: C:\Program Files (x86)\LiveSplit\Components
+[5] Localice y usa el archivo  "Game.ASL"
+
+
 
 ## About y Licencias
 ![Info](https://github.com/neimex23/HitCounterManager/blob/master/Images/Wiki/About_Info.png)
@@ -137,3 +194,4 @@ Usar esta opción si el evento que buscan no está en las opciones anteriores
 
 # Dark Souls
 ### Muy Pronto
+
