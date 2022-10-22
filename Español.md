@@ -221,9 +221,7 @@ El Spliter es compatible con las últimas versiones de:
 ## Muere un Boss
 Con esta configuración se pasará automáticamente de Split cuando un Boss muera
 
-![SekiroBosses](https://github.com/neimex23/HitCounterManager/blob/master/Images/Wiki/SekiroBosses.png)
-
-> Misma estructura que Sekiro pero en Ds1
+[Estructura General](https://github.com/neimex23/HitCounterManager/wiki/Espa%C3%B1ol#estructura-principal)
 
  - **How**:  
 	- **Loading Game After**: El evento sucederá luego de una pantalla de carga
@@ -260,7 +258,7 @@ Con esta configuración se pasará automáticamente de Split cuando un Boss muer
 Con esta configuración se pasará automáticamente de Split cuando una fogata sea activada
 
 ![Ds1Bonfire](https://github.com/neimex23/HitCounterManager/blob/master/Images/Wiki/Ds1BonFire.png)
-- **Bonfire**: Se debe seleccionar el Hoguera.
+- **Bonfire**: Se debe seleccionar el Hoguera. (Se Puede Buscar escribiendo)
 - **State**:
 	- **Discovered**:  Cuando la hoguera es cargada en el mapa
 	- **Unlocked**: Cuando se Activa la hoguera
@@ -302,7 +300,7 @@ Con esta configuración se pasará automáticamente de Split cuando el jugador o
 	- **Loading Game After**: El evento sucederá luego de una pantalla de carga
 	- **Inmediatly**: El Evento sucede inmediatamente después de recibir las almas
  - **Ítems**:
-	- Todos los ítems del juego.
+	- Todos los ítems del juego.  (Se Puede Buscar escribiendo)
 
 # Dark Souls II Splitter
 ## Compatibilidad
@@ -313,9 +311,7 @@ El Spliter es compatible con las últimas versiones de:
 ## Muere un Boss
 Con esta configuración se pasará automáticamente de Split cuando un Boss muera
 
-![SekiroBosses](https://github.com/neimex23/HitCounterManager/blob/master/Images/Wiki/SekiroBosses.png)
-
-> Misma estructura que Sekiro pero en Ds2
+[Estructura General](https://github.com/neimex23/HitCounterManager/wiki/Espa%C3%B1ol#estructura-principal)
 
  - **How**:  
 	- **Loading Game After**: El evento sucederá luego de una pantalla de carga
@@ -384,4 +380,76 @@ Con esta configuración se pasará automáticamente de Split cuando el jugador p
 - **Margin**: Es el margen de la posición en todas las direcciones +/- Valor
 
 # Dark Souls III
+## Compatibilidad
+El Spliter es compatible con todas las versiones de:
+-  **Dark Souls III**
+-  La bandera de **Subir el personaje no funciona en versiones anteriores a la 1.15.0**
+
+## Muere un Boss
+Con esta configuración se pasará automáticamente de Split cuando un Boss muera
+
+[Estructura General](https://github.com/neimex23/HitCounterManager/wiki/Espa%C3%B1ol#estructura-principal)
+
+ - **How**:  
+	- **Loading Game After**: El evento sucederá luego de una pantalla de carga
+	- **Inmediatly**: El Evento sucede inmediatamente después de recibir las almas
+ - **Bosses**:
+	 - Iudex Gundyr
+	 - Vordt of the Boreal Valley
+	 - Curse-Rotted Greatwood
+	 - Crystal Sage
+	 - Abyss Watchers
+	 - Deacons of the Deep
+	 - High Lord Wolnir
+	 - Old Demon King
+	 - Pontiff Sulyvahn
+	 - Yhorm the Giant
+	 - Aldrich, Devourer of Gods
+	 - Dancer of the Boreal Valley
+	 - Dragonslayer Armour
+	 - Oceiros, the Consumed King
+	 - Champion Gundyr
+	 - Lothric, Younger Prince
+	 - Ancient Wyvern
+	 - Nameless King
+	 - Soul of Cinder
+	 - Sister Friede
+	 - Champion's Gravetender & Gravetender Greatwolf
+	 - Demon in Pain & Demon From Below / Demon Prince
+	 - Halflight, Spear of the Church
+	 - Darkeater Midir
+	 - Slave Knight Gael
+
+## Sube Nivel Personaje
+Con esta configuración se pasará automáticamente de Split cuando se suba un Atributo especifico en una hoguera
+
+![Ds3Lvl](https://github.com/neimex23/HitCounterManager/blob/master/Images/Wiki/Ds3Lvl.png)
+- **Attribute**: Selecciona el atributo
+- **Value**: El valor el cual por el atributo realiza Split
+**How**:  
+	- **Loading Game After**: El evento sucederá luego de una pantalla de carga
+	- **Inmediatly**: El Evento sucede inmediatamente al subir el nivel.
+
+## Activar Hoguera
+Con esta configuración se pasará automáticamente de Split cuando una fogata sea activada
+
+![Ds3Bonfire](https://github.com/neimex23/HitCounterManager/blob/master/Images/Wiki/Ds3Bonfire.jpg)
+- **Bonfire**: Se debe seleccionar el Hoguera. (Se Puede Buscar escribiendo)
+- **How**:  
+	- **Loading Game After**: El evento sucederá luego de una pantalla de carga
+	- **Inmediatly**: El Evento sucede inmediatamente al activar la hoguera.
+
+## Eventos Personalizados
+
+Usar esta opción si el evento que buscan no está en las opciones anteriores
+**Ejemplo obtener un ítem. **
+
+![Ds3Cf](https://github.com/neimex23/HitCounterManager/blob/master/Images/Wiki/Ds3Cf.png)
+
+ - **Get List Flags**: Abre un navegador con un Pastebin que contiene referencias a todos los eventos en Ds3. Si es por número debe ingresarse en ID, en caso contrario utilizar las opciones que aparecen.
+  - **How**:
+	 - **Loading Game After**: El evento sucederá luego de una pantalla de carga
+	 - **Inmediatly**: El Evento sucede inmediatamente.
+
+# Elden Ring Splitter
 ### Muy Pronto
