@@ -12,6 +12,8 @@
 
 	- Elden Ring: No Intros
 	
+## Indice
+
 ## Problemas o Bugs
 - Si Tienes Problemas con la configuración o algo no funciona bien no dudes en contactarme:
 	- Abriendo un [Issue Case](https://github.com/neimex23/HitCounterManager/issues) {Usar Ingles}
@@ -452,7 +454,63 @@ Usar esta opción si el evento que buscan no está en las opciones anteriores
 	 - **Inmediatly**: El Evento sucede inmediatamente.
 
 # Elden Ring Splitter
-### Muy Pronto
+## Compatibilidad
+Splitter Compatible con todas las versiones de:
+- Elden Ring **Sin EAC**
+
+## Como Desactivar proteccion contra trampas
+**EAC (Easy Anti Cheats) prohíbe la acción de cualquier aplicación de terceros** contra Elden Ring, haciendo que sea imposible manipular datos ya sea por el Splitter u otros programas.
+Para desactivarlo siga estos pasos:
+
+![ERNEAC](https://github.com/neimex23/HitCounterManager/blob/master/Images/Wiki/EldenWithoutEAC.png)
+ 1. Acceder a la ruta de instalación de Elden Ring y Renombrar el archivo "start_protected_game.exe" por "start_protected_game.exe.bak"
+ 2. Hacer una copia de "eldenring.exe"
+ 3. Renombrar la copia como "start_protected_game.exe" 
+> Es importante renovar el exe de “eldenring.exe” convertido en “start_protected_game.exe” cada vez que haya una nueva versión de Elden Ring
+
+
+## Muere un Boss
+Con esta configuración se pasará automáticamente de Split cuando un Boss muera
+
+[Estructura General](https://github.com/neimex23/HitCounterManager/wiki/Espa%C3%B1ol#estructura-principal)
+
+ - **How**:  
+	- **Loading Game After**: El evento sucederá luego de una pantalla de carga
+	- **Inmediatly**: El Evento sucede inmediatamente después de recibir el recuerdo
+ - **Bosses**:
+	- Todos los bosses
+
+## Activar Gracia
+Con esta configuración se pasará automáticamente de Split cuando una gracia sea activada
+
+![EldenGrace](https://github.com/neimex23/HitCounterManager/blob/master/Images/Wiki/EldenGrace.jpg)
+- **Grace**: Se debe seleccionar gracia. (Se Puede Buscar escribiendo)
+- **How**:  
+	- **Loading Game After**: El evento sucederá luego de una pantalla de carga
+	- **Inmediatly**: El Evento sucede inmediatamente al activar la gracia.
+
+## Pasar sobre Posición
+Con esta configuración se pasará automáticamente de Split cuando el jugador pase por cierta ubicación
+
+![ErPosition](https://github.com/neimex23/HitCounterManager/blob/master/Images/Wiki/EldenPosition.png)
+
+- **How**:
+	-  **Loading Game After**: El evento sucederá luego de una pantalla de carga
+	- **Inmediatly**: El Evento sucede inmediatamente al pasar la zona
+- **Get Position**: Con el jugador en el sitio rellena automáticamente los valores **X,Y,Z**
+- **Margin**: Es el margen de la posición en todas las direcciones +/- Valor
+
+## Eventos Personalizados
+
+Usar esta opción si el evento que buscan no está en las opciones anteriores
+**Ejemplo obtener un ítem. **
+
+![EldenCf](https://github.com/neimex23/HitCounterManager/blob/master/Images/Wiki/EldenCf.png)
+
+ - **Get List Flags**: Abre un navegador con un Pastebin que contiene referencias a todos los eventos en EldenRing.
+  - **How**:
+	 - **Loading Game After**: El evento sucederá luego de una pantalla de carga
+	 - **Inmediatly**: El Evento sucede inmediatamente.
 
 # Hollow Knight Splitter
 ## Compatibilidad
@@ -693,6 +751,7 @@ Se marca la casilla correspondiente:
 	- Salubra 2
 	- Salubra 3
 	- Salubra 4
+	
 ## Pasar sobre Posición
 Con esta configuración se pasará automáticamente de Split cuando el jugador pase por cierta ubicación
 
@@ -710,7 +769,7 @@ El Spliter es compatible con todas las versiones de:
 Con esta configuración se pasará automáticamente de Split cuando se complete un capitulo
 Se marca la casilla correspondiente
 
-![CelesteChapter](https://github.com/neimex23/HitCounterManager/blob/master/Images/Wiki/Celeste%20Chapter.jpg)
+![CelesteChapter](https://github.com/neimex23/HitCounterManager/blob/master/Images/Wiki/CelesteChapter.jpg)
 
 	- Prologue (Complete)
 	- Chapter 1 - Forsaken City A/B/C (Complete)
@@ -727,6 +786,7 @@ Se marca la casilla correspondiente
 ## Al Pasar por un punto de control
 Con esta configuración se pasará automáticamente de Split cuando pases por un  punto de control, Se marca la casilla correspondiente
 
+![CelesteCheckpoint](https://github.com/neimex23/HitCounterManager/blob/master/Images/Wiki/CelesteCheckPoint.png)
 
 	- Chapter 1 - Crossing (A) / Contraption (B) (CP 1)
 	- Chapter 1 - Chasm (A) / Scrap Pit (B) (CP 2)
@@ -826,4 +886,4 @@ Se marca casilla correspondiente
 	- Mausoleum II
 	- Mausoleum III
 
-# ===================================
+# ================================
