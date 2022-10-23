@@ -453,3 +453,377 @@ Usar esta opción si el evento que buscan no está en las opciones anteriores
 
 # Elden Ring Splitter
 ### Muy Pronto
+
+# Hollow Knight Splitter
+## Compatibilidad
+El Spliter es compatible con todas las versiones de:
+- Hollow Knight
+
+## Muere un Boss
+Con esta configuración se pasará automáticamente de Split cuando un Boss muera
+Se marca la casilla correspondiente:
+
+![HollowBoss](https://github.com/neimex23/HitCounterManager/blob/master/Images/Wiki/HollowBoss.png)
+- **Bosses**:
+	- Broken Vessel
+	- Brooding Mawlek
+	- Collector
+	- Crystal Guardian
+	- Dung Defender
+	- Elder Hu
+	- False Knight
+	- Failed Champion
+	- Flukemarm
+	- Galien
+	- God Tamer
+	- Gorb
+	- Grey Prince Zote
+	- Gruz Mother
+	- Hive Knight
+	- Hornet (Greenpath)
+	- Hornet (Kingdom's Edge)
+	- Lost Kin
+	- Mantis Lords
+	- Markoth
+	- Marmu
+	- Massive Moss Charger
+	- Nightmare King Grimm
+	- No Eyes
+	- Nosk
+	- Oro & Mato Nail Bros
+	- Pure Vessel
+	- Radiance
+	- The Hollow Knight
+	- Paintmaster Sheo
+	- Great Nailsage Sly
+	- Soul Master
+	- Soul Tyrant
+	- Traitor Lord
+	- Troupe Master Grimm
+	- Uumuu
+	- Watcher Knight
+	- White Defender
+	- Xero
+
+## Muere un MiniBoss/Coliseos y Otros
+Con esta configuración se pasará automáticamente de Split cuando uno de los siguientes eventos ocurra.
+Se marca la casilla correspondiente:
+
+![HollowMiniBoss](https://github.com/neimex23/HitCounterManager/blob/master/Images/Wiki/HollowMiniboss.png)
+- **Eventos**:
+	- Enraged Guardian
+	- Oblobbles
+	- Soul Warrior
+	- Soul Twister
+	- Aspid Hunter
+	- Moss Knight
+	- Shrumal Ogres
+	- Zote Rescued - Vengefly King
+	- Zote Rescued - Deepnest
+	- Zote Defeated - Colosseum
+	- First Dreamer
+	- Second Dreamer
+	- Third Dreamer
+	- Colosseum Warrior Completed
+	- Colosseum Conqueror Completed
+	- Colosseum Fool Completed
+	- Aluba
+	- Great Hopper
+	- Gorgeous Husk
+	- Menderbug
+	- Mimic 1
+	- Mimic 2
+	- Mimic 3
+	- Mimic 4
+	- Mimic 5
+	- Path of Pain - Completed
+	- Flower Quest - Completed
+
+## Panteones
+Con esta configuración se pasará automáticamente de Split en Panteones
+Se puede configurar de 2 formas:
+- Split por selección de Boses
+- Split por panteón
+
+### Split por selección de Boses
+![HPSB](https://github.com/neimex23/HitCounterManager/blob/master/Images/Wiki/HollowPanteonSB.png)
+- **Lista**: 
+	- Grey Prince Zote
+	-Vengefly King
+	- Gruz Mother
+	- False Knight
+	- Massive Moss Charger
+	- Hornet (Protector)
+	- Gorb
+	- Dung Defender
+	- Soul Warrior
+	- Brooding Mawlek
+	- Oro & Mato Nail Bros
+	- Xero
+	- Crystal Guardian
+	- Soul Master
+	- Oblobbles
+	- Sisters of Battle
+	- Marmu
+	- Flukemarm
+	- Broken Vessel
+	- Galien
+	- Paintmaster Sheo
+	- Hive Knight
+	- Elder Hu
+	- The Collector
+	- God Tamer
+	- Troupe Master Grim
+	- Watcher Knights
+	- Uumuu
+	- Nosk
+	- Winged Nosk
+	- Great Nailsage Slay
+	- Hornet (Sentinel)
+	- Enraged Guardian
+	- Lost Kin
+	- No Eyes
+	- Traitor Lord
+	- White Defender
+	- Soul Tyrant
+	- Markoth
+	- Failed Champion
+	- Nightmare King Grimm
+	- Pure Vessel
+	- Absolute Radiance
+
+Con esta opción pasara un Split cada vez que venzas los boses seleccionados,
+Si decides hacer **Panteones 1+2+3+4 y luego P5** o al revés existe una función de reiniciar internamente las flags sin tener que reiniciar la run para ello se debe tener en cuenta si su run tiene a "**Príncipe Gris Zote**", (chequear o no correspondientemente)
+
+### Split por Panteon
+![HPPP](https://github.com/neimex23/HitCounterManager/blob/master/Images/Wiki/HollowPanteonPP.png)
+- Lista:
+	- Pantheon of the Master
+	- Pantheon of the Artist
+	- Pantheon of the Sage
+	- Pantheon of the Knight
+	- Pantheon of Hallownest
+
+Con Esta opción pasara un Split cada vez que completes un panteón seleccionado
+
+## Obtener un Item
+### Skills
+Con esta configuración se pasará automáticamente de Split cuando obtenga una Habilidad
+Se marca la casilla correspondiente:
+
+![HSkills](https://github.com/neimex23/HitCounterManager/blob/master/Images/Wiki/HollowSkills.png)
+- **Lista**:
+	- Abyss Shriek
+	- Crystal Heart
+	- Cyclone Slash
+	- Dash Slash
+	- Descending Dark
+	- Desolate Dive
+	- Dream Nail
+	- Dream Nail - Awoken
+	- Dream Gate
+	- Great Slash
+	- Howling Wraiths
+	- Isma's Tear
+	- Mantis Claw
+	- Monarch Wings
+	- Mothwing Cloak
+	- Shade Cloak
+	- Shade Soul
+	- Vengeful Spirit
+
+### Charms 
+Con esta configuración se pasará automáticamente de Split cuando obtenga un Amuleto
+Se marca la casilla correspondiente:
+
+![HCharms](https://github.com/neimex23/HitCounterManager/blob/master/Images/Wiki/HollowCharm.png)
+- **Lista**:
+	- Baldur Shell
+	- Dashmaster
+	- Deep Focus
+	- Defenders Crest
+	- Dreamshield
+	- Dream Wielder
+	- Flukenest
+	- Fragile Greed
+	- Fragile Heart
+	- Fragile Strength
+	- Fury of the Fallen
+	- Gathering Swarm
+	- Glowing Womb
+	- Grimmchild
+	- Grimmchild Lvl 2
+	- Grimmchild Lvl 3
+	- Grimmchild Lvl 4
+	- Grubberfly's Elegy
+	- Grubsong
+	- Heavy Blow
+	- Hiveblood
+	- Joni's Blessing
+	- White Fragment - Queen's
+	- White Fragment - King's
+	- Kingsoul 
+	- Lifeblood Core
+	- Lifeblood Heart
+	- Longnail
+	- Mark of Pride
+	- Nailmaster's Glory
+	- Quick Focus
+	- Quick Slash
+	- Shaman Stone
+	- Shape of Unn
+	- Sharp Shadow
+	- Soul Catcher
+	- Soul Eater
+	- Spell Twister
+	- Spore Shroom
+	- Sprintmaster
+	- Stalwart Shell
+	- Steady Body
+	- Thorns of Agony
+	- Unbreakable Greed
+	- Unbreakable Heart
+	- Unbreakable Strength
+	- Void Heart
+	- Wayward Compass
+	- Weaversong
+	- Shrumal Ogres (Charm)
+	- Fog Canyon
+	- Salubra 1
+	- Salubra 2
+	- Salubra 3
+	- Salubra 4
+## Pasar sobre Posición
+Con esta configuración se pasará automáticamente de Split cuando el jugador pase por cierta ubicación
+
+![HollowPosition](https://github.com/neimex23/HitCounterManager/blob/master/Images/Wiki/HollowPosition.jpg)
+
+- **Get Position**: Con el jugador en el sitio rellena automáticamente los valores **X,Y,Z, Scene**
+- **Margin**: Es el margen de la posición en todas las direcciones +/- Valor
+
+# Celeste Splitter
+## Compatibilidad
+El Spliter es compatible con todas las versiones de:
+- Celeste
+
+## Al Pasar Un Capitulo
+Con esta configuración se pasará automáticamente de Split cuando se complete un capitulo
+Se marca la casilla correspondiente
+
+![CelesteChapter](https://github.com/neimex23/HitCounterManager/blob/master/Images/Wiki/Celeste%20Chapter.jpg)
+
+	- Prologue (Complete)
+	- Chapter 1 - Forsaken City A/B/C (Complete)
+	- Chapter 2 - Old Site A/B/C (Complete)
+	- Chapter 3 - Celestial Resort A/B/C (Complete)
+	- Chapter 4 - Golden Ridge A/B/C (Complete)
+	- Chapter 5 - Mirror Temple A/B/C (Complete)
+	- Chapter 6 - Reflection A/B/C (Complete)
+	- Chapter 7 - The Summit A/B/C (Complete)
+	- Epilogue (Complete)
+	- Chapter 8 - Core A/B/C (Complete)
+	- Chapter 9 - Farewell (Complete)
+ 
+## Al Pasar por un punto de control
+Con esta configuración se pasará automáticamente de Split cuando pases por un  punto de control, Se marca la casilla correspondiente
+
+
+	- Chapter 1 - Crossing (A) / Contraption (B) (CP 1)
+	- Chapter 1 - Chasm (A) / Scrap Pit (B) (CP 2)
+	- Chapter 2 - Intervention (A) / Combination Lock (B) (CP 1)
+	- Chapter 2 - Awake (A) / Dream Altar (B) (CP 2)
+	- Chapter 3 - Huge Mess (A) / Staff Quarters (B) (CP 1)
+	- Chapter 3 - Elevator Shaft (A) / Library (B) (CP 2)
+	- Chapter 3 - Presidential Suite (A) / Rooftop (B) (CP 3)
+	- Chapter 4 - Shrine (A) / Stepping Stones (B) (CP 1)
+	- Chapter 4 - Old Trail (A) / Gusty Canyon (B) (CP 2)
+	- Chapter 4 - Cliff Face (A) / Eye Of The Storm (B) (CP 3)
+	- Chapter 5 - Depths (A) / Central Chamber (B) (CP 1)
+	- Chapter 5 - Unravelling (A) / Through The Mirror (B) (CP 2)
+	- Chapter 5 - Search (A) / Mix Master (B) (CP 3)
+	- Chapter 5 - Rescue (A) (CP 4)
+	- Chapter 6 - Lake (A) / Reflection (B) (CP 1)
+	- Chapter 6 - Hollows (A) / Rock Bottom (B) (CP 2)
+	- Chapter 6 - Reflection (A) / Reprieve (B) (CP 3)
+	- Chapter 6 - Rock Bottom (A) (CP 4)
+	- Chapter 6 - Resolution (A) (CP 5)
+	- Chapter 7 - 500M (A) / 500M (B) (CP 1)
+	- Chapter 7 - 1000M (A) / 1000M (B) (CP 2)
+	- Chapter 7 - 1500M (A) / 1500M (B) (CP 3)
+	- Chapter 7 - 2000M (A) / 2000M (B) (CP 4)
+	- Chapter 7 - 2500M (A) / 2500M (B) (CP 5)
+	- Chapter 7 - 3000M (A) / 3000M (B) (CP 6)
+	- Chapter 8 - Into The Core (A) / Into The Core (B) (CP 1)
+	- Chapter 8 - Hot And Cold (A) / Burning Or Freezing (B) (CP 2)
+	- Chapter 8 - Heart Of The Mountain (A) / Heartbeat (B) (CP 3)
+	- Chapter 9 - Singular (CP 1)
+	- Chapter 9 - Power Source (CP 2)
+	- Chapter 9 - Remembered (CP 3)
+	- Chapter 9 - Event Horizon (CP 4)
+	- Chapter 9 - Determination (CP 5)
+	- Chapter 9 - Stubbornness (CP 6)
+	- Chapter 9 - Reconciliation (CP 7)
+	- Chapter 9 - Farewell (CP 8)
+
+# Cuphead Splitter
+## Compatibilidad
+El Spliter es compatible con la ultima version de:
+- Cuphead
+- Cuphead: The Delicious Last Course
+
+## Muere un Boss
+Con esta configuración se pasará automáticamente de Split cuando un Boss muera
+Se marca la casilla correspondiente:
+
+![CupheadBoses](https://github.com/neimex23/HitCounterManager/blob/master/Images/Wiki/CupheadBoss.png)
+- **Bosses**:
+	- The Root Pack
+	- Goopy Le Grande
+	- Cagney Carnation
+	- Ribby And Croaks
+	- Hilda Berg
+	- Baroness Von Bon Bon
+	- Djimmi The Great
+	- Beppi The Clown
+	- Wally Warbles
+	- Grim Matchstick
+	- Rumor Honeybottoms
+	- Captin Brineybeard
+	- Werner Werman
+	- Dr. Kahl's Robot
+	- Sally Stageplay
+	- Cala Maria
+	- Phantom Express
+	- King Dice
+	- Devil
+	- -------DLC--------
+	- Glumstone The Giant
+	- Mortimer Freeze
+	- The Howling Aces
+	- Esther Winchester
+	- Moonshine Mob
+	- Chef Saltbaker
+	- Demon and Angel
+	- Chess Pawns
+	- Chess Knight
+	- Chess Bishop
+	- Chess Rook
+	- Chess Queen
+
+## Se Completa un Nivel
+Con esta configuración se pasará automáticamente de Split cuando un nivel es completo
+Se marca casilla correspondiente
+
+![CupheadBoss](https://github.com/neimex23/HitCounterManager/blob/master/Images/Wiki/CupheadBoss.png)
+
+	- Forest Follies
+	- Treetop Trouble
+	- Funfair Fever
+	- Funhouse Frazzle
+	- Perilous Piers
+	- Rugged Ridge
+	- Mausoleum I
+	- Mausoleum II
+	- Mausoleum III
+
+# ===================================
