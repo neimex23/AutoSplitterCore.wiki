@@ -1,4 +1,3 @@
-
 # AutoSplitterCore Español
 ## Introducción
 **AutoSplitterCore** es una Extensión para HitCounterManager que permite la posibilidad de pasar Split automáticamente cuando un suceso interno en el juego sucede.
@@ -12,8 +11,6 @@
 
 	- Elden Ring: No Intros
 	
-## Indice
-
 ## Problemas o Bugs
 - Si Tienes Problemas con la configuración o algo no funciona bien no dudes en contactarme:
 	- Abriendo un [Issue Case](https://github.com/neimex23/HitCounterManager/issues) {Usar Ingles}
@@ -128,13 +125,13 @@ en "Game" pon el juego que buscas
 Localice y use el archivo  "Game.ASL"
 
 
-
 ## About y Licencias
 ![Info](https://github.com/neimex23/HitCounterManager/blob/master/Images/Wiki/About_Info.png)
 ![License](https://github.com/neimex23/HitCounterManager/blob/master/Images/Wiki/About_License.png)
 
 - **Info**: Aquí puedes ver **Notas sobre los Splitters**, se irán mencionando a largo de la wiki.
 - **Licencias**: Para ***evitar problemas legales*** se muestran nombres, colaboraciones y tipos de licencia en el programa, aquí puedes consultar todas.
+
 
 # Sekiro Splitter
 ## Compatibilidad
@@ -213,6 +210,7 @@ Usar esta opción si el evento que buscan no está en las opciones anteriores
   - **How**:
 	 - **Loading Game After**: El evento sucederá luego de una pantalla de carga
 	 - **Inmediatly**: El Evento sucede inmediatamente.
+
 
 # Dark Souls Splitter
 ## Compatibilidad
@@ -298,11 +296,13 @@ Con esta configuración se pasará automáticamente de Split cuando el jugador o
 ![SekiroBosses](https://github.com/neimex23/HitCounterManager/blob/master/Images/Wiki/SekiroBosses.png)
 
 > Estructura Similar a Bosses pero con ítems
+
  - **How**:  
 	- **Loading Game After**: El evento sucederá luego de una pantalla de carga
 	- **Inmediatly**: El Evento sucede inmediatamente después de recibir las almas
  - **Ítems**:
 	- Todos los ítems del juego.  (Se Puede Buscar escribiendo)
+
 
 # Dark Souls II Splitter
 ## Compatibilidad
@@ -453,6 +453,7 @@ Usar esta opción si el evento que buscan no está en las opciones anteriores
 	 - **Loading Game After**: El evento sucederá luego de una pantalla de carga
 	 - **Inmediatly**: El Evento sucede inmediatamente.
 
+
 # Elden Ring Splitter
 ## Compatibilidad
 Splitter Compatible con todas las versiones de:
@@ -511,6 +512,7 @@ Usar esta opción si el evento que buscan no está en las opciones anteriores
   - **How**:
 	 - **Loading Game After**: El evento sucederá luego de una pantalla de carga
 	 - **Inmediatly**: El Evento sucede inmediatamente.
+
 
 # Hollow Knight Splitter
 ## Compatibilidad
@@ -759,6 +761,7 @@ Con esta configuración se pasará automáticamente de Split cuando el jugador p
 
 - **Get Position**: Con el jugador en el sitio rellena automáticamente los valores **X,Y,Z, Scene**
 - **Margin**: Es el margen de la posición en todas las direcciones +/- Valor
+
 
 # Celeste Splitter
 ## Compatibilidad
