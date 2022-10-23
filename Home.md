@@ -7,3 +7,4 @@ Here You Can Found every about the addons for HCM
 Aqui Podras Encontrar Todo lo que necesitas Saber sobre la Extension para HCM
 
 - [Español Wiki](https://github.com/neimex23/HitCounterManager/wiki/Español)
+- [Video Tutorial](https://youtu.be/_rxZKzsWcJM)
