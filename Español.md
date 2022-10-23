@@ -653,7 +653,6 @@ Se puede configurar de 2 formas:
 	- Absolute Radiance
 
 Con esta opción pasara un Split cada vez que venzas los boses seleccionados,
-Si decides hacer **Panteones 1+2+3+4 y luego P5** o al revés existe una función de reiniciar internamente las flags sin tener que reiniciar la run para ello se debe tener en cuenta si su run tiene a "**Príncipe Gris Zote**", (chequear o no correspondientemente)
 
 ### Split por Panteon
 ![HPPP](https://github.com/neimex23/HitCounterManager/blob/master/Images/Wiki/HollowPanteonPP.png)
