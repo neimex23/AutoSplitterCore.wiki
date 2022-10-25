@@ -465,9 +465,9 @@ Splitter Compatible con todas las versiones de:
 Para desactivarlo siga estos pasos:
 
 ![ERNEAC](https://github.com/neimex23/HitCounterManager/blob/master/Images/Wiki/EldenWithoutEAC.png)
- 1. Acceder a la ruta de instalación de Elden Ring y Crear Un Archivo "steam_appid.txt"
- 2. Dentro poner "1245620" sin las comillas y guardar el archivo
- 3. Usar "eldenring.exe" para ejecutar el juego (Acceso Directo Recomendado)
+ 1. Acceder a la ruta de instalación de Elden Ring y Crear Un Archivo "**steam_appid.txt**"
+ 2. Dentro poner "**1245620**" sin las comillas y guardar el archivo
+ 3. Usar **"eldenring.exe" como administrador** para ejecutar el juego (Acceso Directo Recomendado)
 
 
 ## Muere un Boss
@@ -887,5 +887,23 @@ Se marca casilla correspondiente
 	- Mausoleum I
 	- Mausoleum II
 	- Mausoleum III
+
+## Dishonored Splitter
+## Compatibilidad
+El Spliter es compatible con las siguientes versiones de:
+ - Dishonored
+	 - v1.2
+	 - v1.4/1.4.1 (Ultima) 
+
+## Cumplir un Objetivo
+Con esta configuración se pasará automáticamente de Split cuando complete alguno de los siguientes objetivos:
+
+![DishonoredOptions](https://github.com/neimex23/HitCounterManager/blob/master/Images/Wiki/DishonoredOptions.png)
+- Opciones:
+	- Intro End
+	- Mission End
+	- Prision Escape (Sewer Entrace)
+	- Outsider's Dream
+	- Weepers
 
 # =====================
