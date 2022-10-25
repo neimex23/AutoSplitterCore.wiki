@@ -1,4 +1,3 @@
-
 # AutoSplitterCore Español
 ## Introducción
 **AutoSplitterCore** es una Extensión para HitCounterManager que permite la posibilidad de pasar Split automáticamente cuando un suceso interno en el juego sucede.
@@ -888,7 +887,7 @@ Se marca casilla correspondiente
 	- Mausoleum II
 	- Mausoleum III
 
-## Dishonored Splitter
+# Dishonored Splitter
 ## Compatibilidad
 El Spliter es compatible con las siguientes versiones de:
  - Dishonored
