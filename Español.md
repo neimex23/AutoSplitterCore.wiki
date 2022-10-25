@@ -1,3 +1,4 @@
+
 # AutoSplitterCore Español
 ## Introducción
 **AutoSplitterCore** es una Extensión para HitCounterManager que permite la posibilidad de pasar Split automáticamente cuando un suceso interno en el juego sucede.
@@ -464,10 +465,9 @@ Splitter Compatible con todas las versiones de:
 Para desactivarlo siga estos pasos:
 
 ![ERNEAC](https://github.com/neimex23/HitCounterManager/blob/master/Images/Wiki/EldenWithoutEAC.png)
- 1. Acceder a la ruta de instalación de Elden Ring y Renombrar el archivo "start_protected_game.exe" por "start_protected_game.exe.bak"
- 2. Hacer una copia de "eldenring.exe"
- 3. Renombrar la copia como "start_protected_game.exe" 
-> Es importante renovar el exe de “eldenring.exe” convertido en “start_protected_game.exe” cada vez que haya una nueva versión de Elden Ring
+ 1. Acceder a la ruta de instalación de Elden Ring y Crear Un Archivo "steam_appid.txt"
+ 2. Dentro poner "1245620" sin las comillas y guardar el archivo
+ 3. Usar "eldenring.exe" para ejecutar el juego (Acceso Directo Recomendado)
 
 
 ## Muere un Boss
