@@ -152,3 +152,127 @@ Default: “*C:\ProgramFiles(x86)\LiveSplitComponents*” Locate and use the fil
 •  **Licenses**: To avoid legal problems, names,  collaborations,  and license types are shown in the  
 program, here you can see all of them
 
+
+# Sekiro Splitter
+## Compatibility
+The Splitter is compatible with:
+-  **Sekiro Shadow Die Twice 1.04  to last version**
+ 
+## Kill a Boss
+Use this Configuration for Split Automatically when a Boss Die
+
+![SekiroBosses](https://github.com/neimex23/HitCounterManager/blob/master/Images/Wiki/SekiroBosses.png)
+ - **How**:  
+	- **Loading Game After**: Events happen after a Loading Screen.
+	- **Inmediatly**: Event happen after obtain Memory 
+ - **Bosses**:
+	- Genichiro Ashina - Tutorial *{After cutscene}*
+	- Gyoubu Masataka Oniwa
+	- Lady Butterfly
+	- Genichiro Ashina
+	- Folding Screen Monkeys
+	- Guardian Ape
+	- Headless Ape
+	- Corrupted Monk (ghost)
+	- Emma, the Gentle Blade
+	- Isshin Ashina
+	- Great Shinobi Owl
+	- True Corrupted Monk
+	- Divine Dragon
+	- Owl (Father
+	- Demon of Hatred
+	- Isshin, the Sword Saint
+
+## Kill a MiniBoss
+
+Use this Configuration for Split Automatically when a MiniBoss Die
+
+![SekiroMiniBoses](https://github.com/neimex23/HitCounterManager/blob/master/Images/Wiki/SekiroMiniBosses.png)
+
+- **How**:  
+	- **Loading Game After**: Events happen after a Loading Screen.
+	- **Inmediatly**: Events happen after obtaining Memory 
+- **Description**: When you select a miniboss you get a description about where a Split Event happens.
+- **MiniBoss**
+	- Leader Shigenori Yamauchi
+	- General Naomori Kawarada
+	- Ogre - Ashina Outskirts
+	- General Tenzen Yamauchi
+	- Headless Ako
+	- Blazing Bull
+	- Shigekichi of the Red Guard
+	- Shinobi Hunter Enshin of Misen
+	- Juzou the Drunkard
+	- Lone Shadow Masanaga the Spear-Bearer
+	- Juzou the Drunkard 2
+	- General Kuranosuke Matsumoto
+	- Seven Achina Spears – Shikibu Toshikatsu Yamauchi
+	- Lone Shadow Longswordsman
+	- Headless Ungo
+	- Ashina Elite – Jinsuke Saze
+	- Ogre - Ashina Castle
+	- Lone Shadow Vilehand
+	- Seven Ashina Spears - Shume Masaji Oniwa
+	- Ashina Elite - Ujinari Mizuo
+	- Shichimen Warrior - Abandoned Dungeon
+	- Armored Warrior
+	- Long-arm Centipede Sen’un
+	- Headless Gokan
+	- Long-arm Centipede Giraffe
+	- Snake Eyes Shirahagi
+	- Shichimen Warrior - Ashina Depths
+	- Headless Gacchin
+	- Tokujiro the Glutton
+	- Mist Noble
+	- O'rin of the Water
+	- Sakura Bull of the Palace
+	- Leader Okami
+	- Headless Yashariku
+	- Shichimen Warrior - Fountainhead Palace
+
+## Active a Idol
+Use this Configuration for Split Automatically when a split is activated.
+
+![SekiroIdol](https://github.com/neimex23/HitCounterManager/blob/master/Images/Wiki/SekiroIdolos.png)
+
+1. **Locations**: Select the location where the idol is located
+	- Ashina Outskirts
+	- Hirata Estate
+	- Ashina Castle
+	- Abandoned Dungeon
+	- Senpou Temple
+	- Sunken Valley
+	- Ashina Depths
+	- Fountainhead Palace
+
+2. **Index**: This shows the name of the Idol and a check for the active/deactivate flag. (Click to Select once)
+3. **Control**:  When an idol is selected, show the name in the "Select" section.
+	- **Loading Game After**: Events happen after a Loading Screen.
+	- **Inmediatly**: Events happen after activating an idol 
+	- **Add/Remove**: Add or remove the event.
+
+## Trigger a Position
+Use this Configuration for Split Automatically when the player is targeting a specific position.
+
+![SekiroPosition](https://github.com/neimex23/HitCounterManager/blob/master/Images/Wiki/SekiroPosition.jpg)
+- **How**:
+	- **Loading Game After**: Events happen after a Loading Screen.
+	- **Inmediatly**: Events happen immediately.
+- **Get Position**: Get coordinates of position of player in the game **X, Y, Z**
+- **Margin**: Margin of position in all directions +/- Value
+
+## Mortal Journey Run
+This is a special case for Mortal Journe, this uses a flags of positions, and is recommended to **set only this option** if you want to do this run.
+
+![SekiroMJ](https://github.com/neimex23/HitCounterManager/blob/master/Images/Wiki/SekiroMortalJourney.jpg)
+
+## Custom Flags
+
+Use this configuration for split specific event that is not in the other options
+
+![CustomFlag](https://github.com/neimex23/HitCounterManager/blob/master/Images/Wiki/SekiroCF.png)
+
+ - **Get List Flags**: Open a browser with an excel that contains all references to Sekiro events. Put number event into ID box
+  - **How**:
+	- **Loading Game After**: Events happen after a Loading Screen.
+	- **Inmediatly**: Events happen immediately.
