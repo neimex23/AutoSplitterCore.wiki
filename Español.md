@@ -17,6 +17,17 @@
 	- Contactándome por Discord: **Neimex23#6674**
 	- Contactándome por [Twitch](https://twitch.tv/neimex23)
 
+## Instalacion
+- Descarga e instala la ultima version de [HitCounterManager](https://github.com/topeterk/HitCounterManager/releases)
+- Dirigete a Releases de [AutoSplitterCore](https://github.com/neimex23/HitCounterManager/releases) para descargar la ultima version del addon.
+### Portable
+- Descarga el archivo "AutoSplitterCore_Portable_v2.x.0.zip"
+- Descomprime su contenido y ponlo en la misma carpeta que HitCounterManager
+
+### Instalador
+- Descarga el archivo "AutoSplitterCore_Installer_v2.x.0.msi"
+- Ejecuta el archivo, seleccione la misma ruta que HitCounterManager y de siguiente hasta que finalice la instalacion.
+
 ## Programa principal
 ![MainProgram](https://github.com/neimex23/HitCounterManager/blob/master/Images/Wiki/Main.png)
  1.  **Seleccionador de Juego**: Aqui Seleccionas el juego para activar su AutoSplitter
@@ -47,12 +58,11 @@ Para Configurarlos se debe chequear la palomita correspondiente para luego clica
 2. Aquí podrás comprobar si tienes la última versión de AutoSplitterCore
 	- **Current Version:** Muestra la versión actual de la extensión
 	-  **Lastet avalible version**: Muestra la última versión en Github.
-
 	- **Check for New Version**: Puedes actualizar los valores de Current y Lastest versión y si existe una nueva versión muestra un mensaje para llevarte a la página de Github Releases para descargarla.
-
 	- **Go to Download page**: Abre un navegador en Github Releases
-
 	- **Check for updates on Startup**: Si existe una nueva versión de AutoSplitterCore este te mostrara un mensaje al abrir HitCounterManager, desactiva esta opción para que esto no ocurra más.
+3. **Profiles**: Gestiona Tus Perfiles, Carga y Guarda configuraciones de una forma sencilla
+4. **Need a Help:** Abre un Navegador hacia la Wiki
 
 ## Estructura Principal
 Existen muchas formas de configurar los Splitters, iremos juego a juego más adelante pero aquí sabrás los principal.
@@ -124,6 +134,16 @@ en "Game" pon el juego que buscas
 *Default*: C:\Program Files (x86)\LiveSplit\Components
 Localice y use el archivo  "Game.ASL"
 
+## Gestor de Perfiles
+- Aqui podras guardar y cargar tus configuraciones de forma sencilla
+
+![Profiles](https://github.com/neimex23/HitCounterManager/blob/master/Images/Wiki/ProfileManager.png)
+
+ 1. **Path Save**: Elije una ruta donde quieres guardar y cargar tus perfiles, se recomienda dejar por defecto.
+ 2. **Profiles**: Selector de Perfiles aqui se cargan los perfiles disponibles en la carpeta, puede seleccionar uno y Cargarlo o Eliminarlo.
+ 3. **Current Save Control**: Aqui puedes ver el resumen de la configuracion actual (No la del perfil seleccionado) y establecer un nombre y un autor.
+ Para guradarlo usa "**Save Current Profile**"
+
 
 ## About y Licencias
 ![Info](https://github.com/neimex23/HitCounterManager/blob/master/Images/Wiki/About_Info.png)
@@ -162,6 +182,52 @@ Con esta configuración se pasará automáticamente de Split cuando un Boss muer
 	- Owl (Father
 	- Demon of Hatred
 	- Isshin, the Sword Saint
+
+## Muere Un MiniBoss
+Con esta configuración se pasará automáticamente de Split cuando un evento asociado al MiniBoss sucede.
+
+![SekiroMiniBoses](https://github.com/neimex23/HitCounterManager/blob/master/Images/Wiki/SekiroMiniBosses.png)
+ - **How**:  
+	- **Loading Game After**: El evento sucederá luego de una pantalla de carga
+	- **Inmediatly**: El Evento sucede inmediatamente.
+- **Description**: Cuando Selecciones un MiniBoss Obtendras una descripcion de donde realiza el Split Correspondiente
+- **MiniBoss**
+	- Leader Shigenori Yamauchi
+	- General Naomori Kawarada
+	- Ogre - Ashina Outskirts
+	- General Tenzen Yamauchi
+	- Headless Ako
+	- Blazing Bull
+	- Shigekichi of the Red Guard
+	- Shinobi Hunter Enshin of Misen
+	- Juzou the Drunkard
+	- Lone Shadow Masanaga the Spear-Bearer
+	- Juzou the Drunkard 2
+	- General Kuranosuke Matsumoto
+	- Seven Achina Spears – Shikibu Toshikatsu Yamauchi
+	- Lone Shadow Longswordsman
+	- Headless Ungo
+	- Ashina Elite – Jinsuke Saze
+	- Ogre - Ashina Castle
+	- Lone Shadow Vilehand
+	- Seven Ashina Spears - Shume Masaji Oniwa
+	- Ashina Elite - Ujinari Mizuo
+	- Shichimen Warrior - Abandoned Dungeon
+	- Armored Warrior
+	- Long-arm Centipede Sen’un
+	- Headless Gokan
+	- Long-arm Centipede Giraffe
+	- Snake Eyes Shirahagi
+	- Shichimen Warrior - Ashina Depths
+	- Headless Gacchin
+	- Tokujiro the Glutton
+	- Mist Noble
+	- O'rin of the Water
+	- Sakura Bull of the Palace
+	- Leader Okami
+	- Headless Yashariku
+	- Shichimen Warrior - Fountainhead Palace
+
 
 ## Activar un Ídolo
 Con esta configuración se pasará automáticamente de Split cuando un ídolo sea activado
