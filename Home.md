@@ -2,6 +2,7 @@
 Here You Can Found every about the addons for HCM
 
 - [English Wiki](https://github.com/neimex23/HitCounterManager/wiki/English)
+- [Video Tutorial](https://youtu.be/IQ7OBHUdZpY)
 
 ## Bienvenido a la wiki de AutoSplitterCore
 Aqui Podras Encontrar Todo lo que necesitas Saber sobre la Extension para HCM
