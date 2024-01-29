@@ -111,7 +111,7 @@ If you want to know exactly how it works visit: [IGT SoulsGame Explained](https:
 •  **If any IGT option is selected** the control over starting the timer manually will be disabled.  
 •  **The IGT of DS2 and Hollow Knight are calculated manually** by starting and stopping the stopwatch when there are cinematics or a loading screen.
 
-## ASL Scripts
+## ASL Scripts **Remove Feature on 1.13.0**
 **ASL (Auto Split Language) is a programming language created for LiveSplit** that allows to develop an AutoSplitter in a simple way for the application, "*LiveSplit.ScriptableAutoSplit.dll*" was adapted to work in AutoSplitterCore and get the benefits of the Script in the extension.
 
 ![ASLImage](https://github.com/neimex23/HitCounterManager/blob/master/Images/Wiki/ASL.png)
