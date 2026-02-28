@@ -13,3 +13,6 @@ Aqui Podras Encontrar Todo lo que necesitas Saber sobre la Extension para HCM
 ## Elden Ring Disable EAC [Español/English]
 To correct functionality of ASC for Elden Ring / Para el correcto funcionamiento de ASC en Elden Ring
 - [Video Tutorial](https://youtu.be/nGlhoGcb8pI?si=YjvxTUcDnbOFKGeE)
+
+# ASC 3.0
+- [Video Tutorial](https://youtu.be/_6mmyZMfQ1M)
